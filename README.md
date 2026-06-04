@@ -6,7 +6,7 @@ Welcome to my GitHub profile! I'm a **Physics Master's student** passionate abou
 
 ## 🎓 About Me
 
-I'm currently pursuing a Master's degree in Physics with a strong focus on **computational physics** and **vehicle dynamics**. I'm passionate about bridging the gap between theoretical physics and [...]
+I'm currently pursuing a Master's degree in Physics with a strong focus on **computational physics** and **vehicle dynamics**. I'm passionate about bridging the gap between theoretical physics and Computational Physics
 
 ### 🎯 What I Do
 - 🔬 Computational Physics & Scientific Computing
