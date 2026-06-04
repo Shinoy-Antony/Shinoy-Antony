@@ -6,7 +6,7 @@ Welcome to my GitHub profile! I'm a **Physics Master's student** passionate abou
 
 ## 🎓 About Me
 
-I'm currently pursuing a Master's degree in Physics with a strong focus on **computational physics** and **vehicle dynamics**. I'm passionate about bridging the gap between theoretical physics and practical engineering through Python and MATLAB-based simulations. My work revolves around solving differential equations, implementing numerical methods, and visualizing complex physical phenomena.
+I'm currently pursuing a Master's degree in Physics with a strong focus on **computational physics** and **vehicle dynamics**. I'm passionate about bridging the gap between theoretical physics and [...]
 
 ### 🎯 What I Do
 - 🔬 Computational Physics & Scientific Computing
@@ -49,8 +49,10 @@ A comprehensive Python-based simulation of quarter-car suspension dynamics using
 - Generates visualizations of displacement, velocity, and acceleration responses
 - Demonstrates practical automotive engineering applications
 
-**Tech Stack:** Python, SciPy, NumPy, Matplotlib
-**Skills Demonstrated:** 
+**Tech Stack**  
+Python, SciPy, NumPy, Matplotlib
+
+**Skills Demonstrated**
 - Differential equations modeling
 - Numerical methods (ODE solvers)
 - Data visualization
